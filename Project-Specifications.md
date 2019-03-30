@@ -1,8 +1,7 @@
 ## Introduction
 You are avidly browsing the internet using Firefox and DuckDuckGo (or Chrome/Google).  Each time you read something interesting, you open a new tab to learn more.  Like magic, the new tab displays a helpful Spanish word for you to learn.  It is in a large, minimalist font with a one sentence definition below.  It even has a play button to hear how the word is pronounced and an example sentence that uses the word.  If you are learning Spanish, the words offered are determined by its spoken frequency.  Every tab has an impactful word that quickly catapults your learning progress.  If you are a fluent speaker, the words offered are beautiful and complex, harkening back to the days of rich Spanish literature when you had time to read Borges and Garcia Marquez.  As in the case with the beginner, your Spanish speaking is improved nonetheless in an effortless and enjoyable way.  That is the Spanish Vocab Extension (SVE).
  
-![Test](https://github.com/ainaraa/Spanish-Vocab-Extension/blob/master/Magoosh%20Example.jpg)
-Magoosh’s extension for GRE vocabulary is the inspiration for the SVE
+![Magoosh’s extension for GRE vocabulary is the inspiration for the SVE](https://github.com/ainaraa/Spanish-Vocab-Extension/blob/master/Magoosh%20Example.jpg)
 
 ## Project Objectives
 The SVE integrates into Chrome/Firefox by providing a new Spanish word when opening a new tab or refreshing a new tab.
